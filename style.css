@@ -1,0 +1,113 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+
+body,
+html {
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(135deg, #dfe9f3, #ffffff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  height: 40%;
+  width: 30%;
+  background-color: rgb(243, 238, 238);
+  border-radius: 5%;
+  padding: 20px;
+  background-color: rgba(255, 255, 255, 0.55);
+  box-shadow: 0px 12px 25px rgba(0, 0, 0, 0.1);
+}
+.header {
+  margin-left: 30%;
+  margin-top: 4%;
+  margin-bottom: 9%;
+  color: rgb(45, 45, 45);
+}
+label {
+  font-size: medium;
+  font-weight: 400;
+}
+input {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  outline: none;
+  background: #f8f8f8;
+}
+input::placeholder {
+  color: #777;
+  font-size: 14px;
+  position: static;
+}
+input:focus {
+  background-color: white;
+  box-shadow: 0px 0px 10px rgba(180, 180, 180, 0.4);
+  border-color: #b0c4de;
+}
+button {
+  width: 100%;
+  padding: 2%;
+  background: linear-gradient(135deg, #ff9a9e, #fecfef);
+  border: none;
+  border-radius: 10px;
+  font-size: 25px;
+  color: white;
+}
+.alert-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.35);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  animation: fadeIn 0.3s;
+}
+
+.alert-box {
+  width: 340px;
+  background: #ffe6e9;
+  border-radius: 16px;
+  padding: 25px 30px;
+  text-align: center;
+  color: #d14b5a;
+  box-shadow: 0px 10px 25px rgba(255, 150, 150, 0.3);
+  animation: popUp 0.35s;
+  border: 2px solid #ffb8c2;
+}
+.alert-box h3 {
+  margin: 0 0 10px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.alert-box p {
+  margin-bottom: 18px;
+  font-size: 15px;
+  color: #d14b5a;
+}
+
+.alert-close-btn {
+  padding: 12px 22px;
+  background: #ffccd5;
+  color: #d14b5a;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: bold;
+  transition: 0.3s;
+}
